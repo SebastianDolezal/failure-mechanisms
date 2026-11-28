@@ -17,4 +17,6 @@
   <img src="./pages/16.png" width="100%" alt="Page 16">
   <img src="./pages/17.png" width="100%" alt="Page 17">
   <img src="./pages/18.png" width="100%" alt="Page 18">
+  <img src="./pages/19.png" width="100%" alt="Page 19">
+  <img src="./pages/20.png" width="100%" alt="Page 20">
 </p>
