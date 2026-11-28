@@ -19,3 +19,6 @@ results/logs/*.log
 TEST-RUN/
 _pre_fix_stale_state_*/
 _pre_gateBC_fix_stale_state_*/
+EXPLAINER.txt
+/paper
+/codebase_backup_before_api_judges_20260826_215139
