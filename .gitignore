@@ -22,3 +22,8 @@ _pre_gateBC_fix_stale_state_*/
 EXPLAINER.txt
 /paper
 /codebase_backup_before_api_judges_20260826_215139
+EXPLAINER.txt
+run_cloud.sh
+run_cloud_gateBC_fix.sh
+run_cloud_gateB_only.sh
+/pages
